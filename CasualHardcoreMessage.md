@@ -1,4 +1,4 @@
-French : 
+### French : 
 
 Quand vous cliquez sur oui pour activer le mode hardcore, ma nouvelle équation de calcul des PV.
 Après vous devrez fouiller un peu dans les réglages pour modifier les variables, notamment :
@@ -13,7 +13,7 @@ Exemples :
 
 Normalement cela s'accompagne d'une augmentation des dommages des armes, et de l'absorption des dommages des armures, et, pour une impression un peu plus réaliste, une augmentation des dégâts des headshots de 2x à 20x ou 50x, parce qu'une balle dans la tête est légitimement fatale sans casque.
 
-English : 
+### English : 
 
 When you click yes to activate hardcore mode, it will show you the new equation for HP calculation. 
 Then you have to put some diving into the gamesettings to modify variables, notably :
