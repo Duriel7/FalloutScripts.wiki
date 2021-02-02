@@ -3,7 +3,7 @@
 Quand vous cliquez sur oui pour activer le mode hardcore, ma nouvelle équation de calcul des PV.
 Après vous devrez fouiller un peu dans les réglages pour modifier les variables, notamment :
 - fAVDHealthEnduranceMult de 20 à 10 => multiplication de l'endurance par 10 au lieu de 20 pour les PV de base ;
-- fAVDHealthLevelMult  de 10 à 4 => chaque niveau vous apportera 4 PV au lieu de 10 ;
+- fAVDHealthLevelMult  de 10 à 4 => chaque niveau vous apportera 4 PV au lieu de 5 ;
 
 De plus les PV de départ sont de 100 en vanilla, je les ai mis à 50 pour augmenter le sentiment de danger en dehors des villes.
 Exemples : 
@@ -18,7 +18,7 @@ Normalement cela s'accompagne d'une augmentation des dommages des armes, et de l
 When you click yes to activate hardcore mode, it will show you the new equation for HP calculation. 
 Then you have to put some diving into the gamesettings to modify variables, notably :
 - fAVDHealthEnduranceMult from 20 to 10 => this will multiply endurance stat by 10 instead of 20 for base HP ;
-- fAVDHealthLevelMult from 10 to 4 => this will add 4 HP instead of 10 each level up ;
+- fAVDHealthLevelMult from 10 to 4 => this will add 4 HP instead of 5 each level up ;
 
 Also the base starting HP in vanilla is 100, I put it to 50 to enhance the feel of danger outside settlements.
 Examples : 
